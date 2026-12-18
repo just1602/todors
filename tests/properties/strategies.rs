@@ -2,8 +2,7 @@ use std::collections::HashMap;
 
 use chrono::{Duration, Local, NaiveDate};
 use proptest::prelude::*;
-
-use super::task::Task;
+use todors::tasks::task::Task;
 
 #[derive(Debug, PartialEq)]
 pub(crate) struct TaskSnapshot {
